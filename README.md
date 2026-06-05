@@ -8,7 +8,9 @@ Checkout fireship for more info on using the firebase databases for beginners;
 [firebase ultimate beginners guide](https://www.youtube.com/watch?v=9kRgVxULbag&list=PLI6jq7hnHDcRQYqAW0LHJmVNhWLlv8IAV)
    
 <img src="https://electropeak.com/media/catalog/product/cache/a99a51fafac039a73087ecfaa8ccceba/c/o/com-03-037-new-2.jpg" alt="esp32 Image" width="500" height="500">
-<br>*If you're new to the esp32 microcontroller you can checkout this beginner tutorial article:* 
+<br>
+
+*If you're new to the esp32 microcontroller you can checkout this beginner tutorial article:* 
 
 [Getting started with esp32](https://randomnerdtutorials.com/getting-started-with-esp32/)
 
